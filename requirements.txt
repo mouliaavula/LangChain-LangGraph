@@ -5,3 +5,5 @@ langchain-openai
 langgraph
 pydantic
 langchain-huggingface sentence-transformers
+faiss-cpu
+langchain-chroma
